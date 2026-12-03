@@ -1,5 +1,5 @@
 # CapitalGraph AI
-Independent portfolio prototype for infrastructure capital planning. All data is fictional. Not affiliated with Fluidstack.
+CapitalGraph AI is an intelligent capital planning and contract management platform designed to help organizations automate financial obligations, forecast cash flow, and streamline milestone-based capital allocation. All demonstration data is synthetic.
 
 ## Run locally
 ```sh
